@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1e3a8a">
+<meta name="description" content="2026-12-19(토) 식중독 예측지수, 날씨·대기질, 식품·조달 동향, 안전·군 환경관리 동향, 자격시험 실전 문제를 담은 일일 브리핑.">
+<title>2026-12-19 (토) 식품·안전 일일 브리핑</title>
+<style>
+  :root{
+    --bg:#eef2f7;
+    --card:#ffffff;
+    --ink:#111827;
+    --sub:#5b6472;
+    --muted:#8b94a3;
+    --line:#e3e8ef;
+    --navy:#1e3a8a;
+    --blue:#2563eb;
+    --blue-soft:#eff6ff;
+    --blue-line:#bfdbfe;
+    --red:#dc2626;
+    --green:#0f766e;
+    --amber:#b45309;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","맑은 고딕",Roboto,sans-serif;
+    font-size:15px;
+    line-height:1.62;
+    word-break:keep-all;
+  }
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(160deg,#1e3a8a 0%,#1d4ed8 55%,#2563eb 100%);
+    color:#fff;
+    padding:26px 18px 20px;
+  }
+  .hero-inner{max-width:760px;margin:0 auto}
+  .hero-date{
+    display:inline-block;
+    margin:0 0 8px;
+    padding:3px 10px;
+    border-radius:999px;
+    background:rgba(255,255,255,.16);
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:.02em;
+  }
+  .hero h1{margin:0;font-size:25px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
+  .hero-sub{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.82)}
+  .toc{
+    display:flex;
+    gap:6px;
+    margin-top:16px;
+    overflow-x:auto;
+    padding-bottom:2px;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  .toc::-webkit-scrollbar{display:none}
+  .toc a{
+    flex:0 0 auto;
+    padding:6px 11px;
+    border-radius:999px;
+    background:rgba(255,255,255,.14);
+    color:#fff;
+    font-size:12.5px;
+    font-weight:700;
+    white-space:nowrap;
+  }
+  .toc a:hover{text-decoration:none;background:rgba(255,255,255,.24)}
+
+  main{max-width:760px;margin:0 auto;padding:14px 12px 34px}
+
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px 16px 16px;
+    margin:12px 0;
+    box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 20px rgba(15,23,42,.05);
+    scroll-margin-top:10px;
+  }
+  .card-head{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+  .ico{
+    flex:0 0 auto;
+    width:36px;height:36px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:11px;
+    background:var(--blue-soft);
+    font-size:19px;
+    line-height:1;
+  }
+  .card-head h2{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.02em;font-weight:800}
+  .card-meta{margin:0 0 12px 46px;font-size:12px;color:var(--muted);line-height:1.45}
+
+  .note{
+    margin:12px 0 0;
+    font-size:11.5px;
+    color:var(--muted);
+    line-height:1.5;
+  }
+  .note a{color:var(--muted);text-decoration:underline}
+
+  /* poison index */
+  .idx-grid{display:grid;gap:8px}
+  .idx-top{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .idx-reg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .idx{
+    border:1px solid var(--line);
+    border-radius:13px;
+    padding:9px 10px 8px;
+    background:#fbfcfe;
+  }
+  .idx-top .idx-name{font-size:12px}
+  .idx-name{font-size:12.5px;font-weight:700;color:var(--sub);white-space:nowrap}
+  .idx-row{display:flex;align-items:center;gap:6px;margin-top:1px}
+  .idx-val{font-size:23px;font-weight:800;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}
+  .idx-top .idx-val{font-size:20px}
+  .idx-pill{
+    margin-left:auto;
+    padding:1px 7px;
+    border-radius:999px;
+    background:var(--blue-soft);
+    border:1px solid var(--blue-line);
+    color:var(--blue);
+    font-size:11px;
+    font-weight:800;
+    white-space:nowrap;
+  }
+  .idx-delta{font-size:11px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+  .idx-delta.up{color:var(--red)}
+  .idx-delta.down{color:var(--blue)}
+  .idx.hi{border-color:var(--blue-line);background:var(--blue-soft)}
+
+  .map-wrap{
+    margin-top:14px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+    background:#fff;
+  }
+  .map-wrap img{display:block;width:100%;height:auto}
+
+  /* weather */
+  .wx-summary{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:10px;
+  }
+  .chip{
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+    padding:4px 10px;
+    border-radius:999px;
+    background:#f1f5f9;
+    color:#334155;
+    font-size:12px;
+    font-weight:700;
+    line-height:1.4;
+  }
+  .wx-grid{display:grid;gap:8px;grid-template-columns:1fr}
+  .wx{
+    display:grid;
+    grid-template-columns:auto auto;
+    justify-content:space-between;
+    align-items:center;
+    gap:4px 10px;
+    border:1px solid var(--line);
+    border-radius:13px;
+    padding:10px 12px;
+    background:#fbfcfe;
+  }
+  .wx-name{font-size:13px;font-weight:800}
+  .wx-temp{font-size:17px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap;justify-self:end}
+  .wx-temp small{font-size:11px;font-weight:700;color:var(--muted);margin-right:2px}
+  .wx-tags{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;margin-left:0}
+  .wx-tag{
+    padding:2px 7px;
+    border-radius:7px;
+    background:#eef2f7;
+    color:#475569;
+    font-size:11px;
+    font-weight:700;
+    white-space:nowrap;
+  }
+  .wx-tag.good{background:#e6f6f4;color:var(--green)}
+  .wx-tag.mid{background:#fef6e7;color:var(--amber)}
+  @media (min-width:600px){
+    .wx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .wx{grid-template-columns:1fr;justify-items:start}
+    .wx-temp{justify-self:start}
+    .wx-tags{grid-column:auto}
+  }
+
+  /* trends & safety items */
+  .item{padding:13px 0 12px;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:0;padding-top:2px}
+  .item-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:3px}
+  .tag{
+    display:inline-block;
+    padding:1px 7px;
+    border-radius:6px;
+    background:var(--blue-soft);
+    color:var(--blue);
+    font-size:11px;
+    font-weight:800;
+    line-height:1.5;
+    white-space:nowrap;
+  }
+  .tag.warn{background:#fdecec;color:#b91c1c}
+  .tag.green{background:#e6f6f4;color:var(--green)}
+  .tag.amber{background:#fef3e2;color:var(--amber)}
+  .tag.gray{background:#eef1f5;color:#475569}
+  .item h3{margin:0;font-size:15px;line-height:1.45;font-weight:800;letter-spacing:-.01em}
+  .item p{margin:3px 0 0;font-size:13.5px;color:#374151;line-height:1.62}
+  .src{
+    display:inline-block;
+    margin-top:5px;
+    font-size:11.5px;
+    font-weight:700;
+    color:var(--blue);
+  }
+  .src::after{content:" ↗";font-weight:400}
+
+  .callout{
+    margin-top:12px;
+    border:1px solid #f5d9a8;
+    background:#fffaf0;
+    border-radius:13px;
+    padding:12px 13px;
+  }
+  .callout h3{margin:0 0 6px;font-size:14px;font-weight:800;color:#92400e}
+  .callout ol,.callout ul{margin:0;padding-left:18px}
+  .callout li{font-size:13px;line-height:1.6;color:#3f3a2f;margin:3px 0}
+  .callout.blue{border-color:var(--blue-line);background:#f5f9ff}
+  .callout.blue h3{color:var(--navy)}
+  .callout.blue li{color:#243247}
+
+  .edu{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:8px;
+  }
+  .edu-box{
+    flex:1 1 150px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:9px 11px;
+    background:#fff;
+  }
+  .edu-box .loc{font-size:14px;font-weight:800}
+  .edu-box .time{font-size:12px;color:var(--sub);font-weight:700}
+  .edu-box .seat{margin-top:2px;font-size:12.5px;font-weight:800;color:var(--blue)}
+
+  /* quiz */
+  .quiz-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .quiz-bar p{margin:0;font-size:12px;color:var(--muted)}
+  .btn-toggle{
+    flex:0 0 auto;
+    appearance:none;
+    border:1px solid var(--blue-line);
+    background:var(--blue-soft);
+    color:var(--blue);
+    font:inherit;
+    font-size:12px;
+    font-weight:800;
+    padding:6px 11px;
+    border-radius:999px;
+    cursor:pointer;
+  }
+  .btn-toggle:active{transform:scale(.98)}
+  details.q{
+    border:1px solid var(--line);
+    border-radius:13px;
+    background:#fbfcfe;
+    margin:8px 0;
+    overflow:hidden;
+  }
+  details.q[open]{background:#fff;border-color:var(--blue-line)}
+  details.q summary{
+    list-style:none;
+    cursor:pointer;
+    padding:11px 38px 11px 12px;
+    position:relative;
+  }
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary::after{
+    content:"";
+    position:absolute;
+    top:16px;right:15px;
+    width:8px;height:8px;
+    border-right:2px solid var(--muted);
+    border-bottom:2px solid var(--muted);
+    transform:rotate(45deg);
+    transition:transform .15s ease;
+  }
+  details.q[open] summary::after{transform:rotate(-135deg);top:19px}
+  .qno{
+    display:inline-block;
+    padding:1px 7px;
+    border-radius:6px;
+    background:var(--navy);
+    color:#fff;
+    font-size:11px;
+    font-weight:800;
+    margin-right:5px;
+    vertical-align:1px;
+  }
+  .qno.safe{background:#0f766e}
+  .qtext{font-size:14px;font-weight:800;line-height:1.5;letter-spacing:-.01em}
+  .opts{display:block;margin-top:5px;font-size:12.5px;font-weight:600;color:var(--sub);line-height:1.6}
+  .qbody{padding:0 12px 12px;border-top:1px dashed var(--line);margin-top:0}
+  .ans{
+    display:flex;
+    gap:7px;
+    align-items:flex-start;
+    margin:10px 0 0;
+    padding:9px 11px;
+    background:var(--blue-soft);
+    border-radius:10px;
+    font-size:13.5px;
+    font-weight:800;
+    line-height:1.55;
+    color:#0b2a66;
+  }
+  .ans b{flex:0 0 auto;color:var(--blue);font-size:12px;padding-top:1px}
+  .exp{margin:8px 0 0;font-size:13px;line-height:1.65;color:#374151}
+  .ref{margin:7px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+  .ref a{font-weight:700}
+
+  footer{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 18px 30px;
+    font-size:11.5px;
+    line-height:1.65;
+    color:var(--muted);
+    text-align:center;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-date">2026. 12. 19. 토요일</p>
+    <h1>식품·안전 일일 브리핑</h1>
+    <p class="hero-sub">식중독 예측지수 · 날씨·대기질 · 식품·조달 · 안전·군 환경관리 · 자격시험</p>
+    <nav class="toc" aria-label="목차">
+      <a href="#poison">🦠 식중독</a>
+      <a href="#weather">🌤 날씨·대기질</a>
+      <a href="#food">📦 식품·조달</a>
+      <a href="#safety">🦺 안전·환경</a>
+      <a href="#quiz">📝 자격시험 7문항</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ① 식중독 예측지수 -->
+  <section class="card" id="poison">
+    <div class="card-head">
+      <div class="ico" aria-hidden="true">🦠</div>
+      <h2>식중독 예측지수</h2>
+    </div>
+    <p class="card-meta">2026-12-19 (토) 07:00 기준 · <strong>전 지역 관심 단계</strong></p>
+
+    <div class="idx-grid idx-top">
+      <div class="idx">
+        <div class="idx-name">전국</div>
+        <div class="idx-row"><span class="idx-val">17.9</span><span class="idx-pill">관심</span></div>
+      </div>
+      <div class="idx">
+        <div class="idx-name">경기도</div>
+        <div class="idx-row"><span class="idx-val">11.0</span><span class="idx-pill">관심</span></div>
+      </div>
+      <div class="idx">
+        <div class="idx-name">강원</div>
+        <div class="idx-row"><span class="idx-val">18.7</span><span class="idx-pill">관심</span></div>
+      </div>
+    </div>
+
+    <div class="idx-grid idx-reg" style="margin-top:8px">
+      <div class="idx hi">
+        <div class="idx-name">철원군</div>
+        <div class="idx-row"><span class="idx-val">23.6</span><span class="idx-pill">관심</span></div>
+        <div class="idx-delta up">전일 대비 ▲ +3.8</div>
+      </div>
+      <div class="idx">
+        <div class="idx-name">포천시</div>
+        <div class="idx-row"><span class="idx-val">14.8</span><span class="idx-pill">관심</span></div>
+        <div class="idx-delta down">전일 대비 ▼ -8.0</div>
+      </div>
+      <div class="idx">
+        <div class="idx-name">연천군</div>
+        <div class="idx-row"><span class="idx-val">16.1</span><span class="idx-pill">관심</span></div>
+        <div class="idx-delta down">전일 대비 ▼ -9.3</div>
+      </div>
+      <div class="idx">
+        <div class="idx-name">양주시</div>
+        <div class="idx-row"><span class="idx-val">1.9</span><span class="idx-pill">관심</span></div>
+        <div class="idx-delta down">전일 대비 ▼ -20.2</div>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <img src="poisonmap-2026-12-19.png" alt="2026-12-19 식중독 예측지수 요약 지도 — 전국 17.9, 경기도 11.0, 강원 18.7, 철원군 23.6, 포천시 14.8, 연천군 16.1, 양주시 1.9 (모두 관심)" width="1000" height="750">
+    </div>
+    <p class="note">출처: 식품의약품안전처 식중독 예측지도 (poisonmap.mfds.go.kr) · <a href="https://poisonmap.mfds.go.kr/" target="_blank" rel="noopener">식중독 예측지도 바로가기 ↗</a></p>
+  </section>
+
+  <!-- ② 날씨·대기질 -->
+  <section class="card" id="weather">
+    <div class="card-head">
+      <div class="ico" aria-hidden="true">🌤</div>
+      <h2>날씨·대기질</h2>
+    </div>
+    <p class="card-meta">포천 · 철원 · 연천 · 2026-12-19 (토) 오전 6시대 확인</p>
+
+    <div class="wx-summary">
+      <span class="chip">🌡 -7 ~ 0℃</span>
+      <span class="chip">☂ 강수확률 0%</span>
+      <span class="chip">🌫 대기질 좋음~보통</span>
+    </div>
+
+    <div class="wx-grid">
+      <div class="wx">
+        <div class="wx-name">포천시</div>
+        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>-1℃</div>
+        <div class="wx-tags">
+          <span class="wx-tag">강수 0%</span>
+          <span class="wx-tag good">PM10 좋음</span>
+          <span class="wx-tag mid">PM2.5 보통</span>
+        </div>
+      </div>
+      <div class="wx">
+        <div class="wx-name">철원군</div>
+        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>-1℃</div>
+        <div class="wx-tags">
+          <span class="wx-tag">강수 0%</span>
+          <span class="wx-tag good">PM10 좋음</span>
+          <span class="wx-tag mid">PM2.5 보통</span>
+        </div>
+      </div>
+      <div class="wx">
+        <div class="wx-name">연천군</div>
+        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>0℃</div>
+        <div class="wx-tags">
+          <span class="wx-tag">강수 0%</span>
+          <span class="wx-tag good">PM10 좋음</span>
+          <span class="wx-tag good">PM2.5 좋음</span>
+        </div>
+      </div>
+    </div>
+    <p class="note">출처: Apple Weather (WeatherKit) · AirKorea(한국환경공단) 06:00~06:18 기준 · 대기질은 PM10·PM2.5 1시간 등급</p>
+  </section>
+
+  <!-- ③ 식품·조달 주요 동향 -->
+  <section class="card" id="food">
+    <div class="card-head">
+      <div class="ico" aria-hidden="true">📦</div>
+      <h2>식품·조달 주요 동향</h2>
+    </div>
+    <p class="card-meta">2026-12-19 (토) 오전 기준</p>
+
+    <div class="item">
+      <div class="item-head"><span class="tag warn">국내 · 식중독</span><h3>CU ‘연세우유 우유생크림빵’ 제조사, 빵류 제조정지 1개월 사전통지</h3></div>
+      <p>CU ‘연세우유 우유생크림빵’ 제조사인 푸드코아 안성공장이 황색포도상구균 검출로 안성시로부터 <strong>빵류 품목류 제조정지 1개월</strong> 처분을 사전 통지받았습니다. 황색포도상구균 장독소는 100℃ 가열로도 파괴되지 않아 조리·가공 단계의 손 위생과 상처 관리가 핵심입니다.</p>
+      <a class="src" href="https://biz.chosun.com/distribution/food/2026/12/17/CRSV4BSBUBEWXER2PK2VJIJ2UI/" target="_blank" rel="noopener">조선비즈 보도</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag warn">국내 · 회수</span><h3>‘프로틴 피스타치오 초코’ 땅콩 미표시로 1등급 회수·판매중단</h3></div>
+      <p>식약처와 경기 광주시가 체중조절용 조제식품 ‘프로틴 피스타치오 초코’(소비기한 2028-03-10)의 <strong>땅콩 미표시</strong>로 1등급 회수·판매중단 조치했습니다.</p>
+      <a class="src" href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50615" target="_blank" rel="noopener">식약처 보도자료</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag gray">국외 · FDA·CDC</span><h3>미국 FDA 신규 식중독 3건 추적조사 · CDC 버지니아산 생굴 조사 종결</h3></div>
+      <p>FDA·USDA가 신규 식중독 3건(살모넬라 8명, 리스테리아 2명·8명)을 추적조사 중이며, CDC는 버지니아산 생굴 살모넬라(39명) 조사를 종결했습니다.</p>
+      <a class="src" href="https://www.cidrap.umn.edu/salmonella/cdc-ends-its-probe-salmonella-outbreak-linked-raw-oysters" target="_blank" rel="noopener">CIDRAP</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag green">조달 · eaT</span><h3>aT 공공급식(eaT) 2년 연속 4조 원 돌파 · 이중 본인인증제 도입</h3></div>
+      <p>eaT 거래액이 2년 연속 4조 원을 돌파했고, 현장점검 인력 증원(11→37명)과 함께 대표·담당자 <strong>이중 본인인증제</strong>가 도입됐습니다. 국방전자조달에서는 <strong>제9965부대</strong> ‘계란 등 135품목’(약 1억 1,053만 원, <strong>12/22 마감</strong>)과 <strong>해군 3함대</strong> ‘가지 등 588종’(<strong>12/23 마감</strong>) 입찰이 진행 중입니다.</p>
+      <a class="src" href="https://www.mt.co.kr/policy/2026/12/17/2026121709415697934" target="_blank" rel="noopener">머니투데이 보도</a>
+    </div>
+  </section>
+
+  <!-- ④ 안전·군 환경관리 동향 & 현장 포인트 -->
+  <section class="card" id="safety">
+    <div class="card-head">
+      <div class="ico" aria-hidden="true">🦺</div>
+      <h2>안전·군 환경관리 동향</h2>
+    </div>
+    <p class="card-meta">2026-12-19 (토) · 현장 포인트 포함</p>
+
+    <div class="item">
+      <div class="item-head"><span class="tag amber">화학물질</span><h3>「유해화학물질 취급시설 기준 해설서」 공개 &amp; 인체등유해성물질 38종 추가 고시 오늘 시행</h3></div>
+      <p>화학물질안전원이 12/15 「유해화학물질 취급시설 기준 해설서」를 공개해 인체급성·만성·생태유해성 세분화에 따른 시설기준과 중소사업장 적용사례를 안내했습니다. 인체등유해성물질 38종 추가 고시(<strong>제2026-16호</strong>)는 <strong>오늘(12/19) 시행</strong>됩니다.</p>
+      <a class="src" href="https://www.kukinews.com/article/view/kuk202612150184" target="_blank" rel="noopener">쿠키뉴스 보도</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag amber">가스</span><h3>한국가스안전공사 KGS 지침 개정예고 — LP가스 휴·폐지 체크리스트 등</h3></div>
+      <p>LP가스 휴·폐지 사업소 안전조치 체크리스트를 신설하는 「안전관리규정 심사·평가 지침」 개정안과, ’27년 7월 신설되는 고압가스 저장시설 안전관리자 교육과정을 반영한 「실습교육 운영지침」 개정안이 예고됐습니다.</p>
+      <a class="src" href="https://www.kgs.or.kr/kgs/acda/board.do?searchBoardSn=103041" target="_blank" rel="noopener">한국가스안전공사 법규정책 개정예고</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag warn">위험물</span><h3>위험물 예방규정 이행실태 평가 — 지정수량 3,000배 이상, PSM 평가 시 중복 면제</h3></div>
+      <p>「위험물안전관리법 시행령」 제15조 제2항에 따라 지정수량 <strong>3,000배 이상</strong> 제조소등은 정기 이행실태 평가 대상이며, 직전 1년 내 공정안전보고서(PSM) 이행상태 평가를 받은 경우 중복 항목은 면제됩니다.</p>
+      <a class="src" href="https://www.law.go.kr/법령/위험물안전관리법시행령" target="_blank" rel="noopener">위험물안전관리법 시행령 원문</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag gray">군 규정</span><h3>「국방 탄약 및 폭발물 안전관리 훈령」(제3242호, 12/7 개정) · 「군 환경관리 훈령」(제3209호) 제45조</h3></div>
+      <p>「국방 탄약 및 폭발물 안전관리 훈령」(제3242호)이 12월 7일 일부개정·시행됐습니다. 「군 환경관리 훈령」(제3209호) 제45조에 따라 유류저장시설·예상누출경로의 방제물자 비치 상태와 동절기 배관·드럼 누출 여부를 점검해야 합니다.</p>
+      <a class="src" href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000289212" target="_blank" rel="noopener">국방 탄약 및 폭발물 안전관리 훈령</a>
+    </div>
+
+    <div class="item">
+      <div class="item-head"><span class="tag">교육</span><h3>12/22(화) 위험물안전관리자 실무교육 — 마감 12/21(월) 18:00</h3></div>
+      <p>사이버교육 4시간 선이수 후 집합교육 4시간 참석(미이수 시 참석 불가). 접수 마감은 <strong>12/21(월) 18:00</strong>입니다.</p>
+      <div class="edu">
+        <div class="edu-box">
+          <div class="loc">의정부</div>
+          <div class="time">12/22(화) 09:00~13:00</div>
+          <div class="seat">잔여 55석</div>
+        </div>
+        <div class="edu-box">
+          <div class="loc">횡성</div>
+          <div class="time">12/22(화) 14:00~18:00</div>
+          <div class="seat">잔여 53석</div>
+        </div>
+      </div>
+      <a class="src" href="https://safe.kfsi.or.kr/edu/ojt/ojtApplyList.do" target="_blank" rel="noopener">한국소방안전원 실무교육 신청</a>
+    </div>
+
+    <div class="callout">
+      <h3>오늘의 현장 점검 포인트</h3>
+      <ol>
+        <li><strong>유류·위험물</strong>: 「군 환경관리 훈령」 제45조에 따라 유류저장시설·예상누출경로의 방제물자 비치 상태와 동절기 배관·드럼 누출 여부를 확인하세요.</li>
+        <li><strong>화학물질</strong>: 보유 물질이 ‘인체만성유해성물질’로만 구분되거나 전 물질 최대보유량이 최하위 규정수량(LLT) 미만인지 확인하면 정기검사 면제 여부를 가릴 수 있습니다.</li>
+      </ol>
+    </div>
+    <p class="note">참고: <a href="https://www.keco.or.kr/web/lay1/S1T196C1126/contents.do" target="_blank" rel="noopener">한국환경공단 유해화학물질 취급시설 검사·진단</a></p>
+  </section>
+
+  <!-- ⑤ 자격시험 실전 7문항 -->
+  <section class="card" id="quiz">
+    <div class="card-head">
+      <div class="ico" aria-hidden="true">📝</div>
+      <h2>자격시험 실전 7문항</h2>
+    </div>
+    <p class="card-meta">식품 4문항 + 안전 3문항 · 법령·고시 원문 대조 해설 · 문제를 누르면 정답이 열립니다</p>
+
+    <div class="quiz-bar">
+      <p>총 7문항 · 식품 4 · 안전 3</p>
+      <button class="btn-toggle" id="toggleAll" type="button">정답 모두 펼치기</button>
+    </div>
+
+    <!-- 식품 -->
+    <details class="q">
+      <summary>
+        <span class="qno">식품 Q1</span><span class="qtext">HACCP 인증 유효기간과 연장 신청 기한은?</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>유효기간 3년 · 만료 60일 전까지 연장 신청</span></p>
+        <p class="exp">「식품위생법」 제48조의2 제1항에 따라 HACCP 인증의 유효기간은 <strong>3년</strong>이며, 같은 법 시행규칙 제68조의2 제2항에 따라 만료 <strong>60일 전까지</strong> 연장신청해야 합니다. 인증기관은 만료 90일 전까지 사전 통지합니다.</p>
+        <p class="ref">근거: 「식품위생법」 제48조의2 · 「식품위생법 시행규칙」 제68조의2 · <a href="https://www.law.go.kr/법령/식품위생법" target="_blank" rel="noopener">식품위생법 원문 ↗</a></p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary>
+        <span class="qno">식품 Q2</span><span class="qtext">집단급식소 보존식 의무 보관 시간과 위반 시 과태료 상한은?</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>144시간 이상 보관 · 1천만 원 이하 과태료</span></p>
+        <p class="exp">「식품위생법」 제88조 제2항 제2호에 따라 매회 1인분 이상을 <strong>144시간 이상</strong> 보관해야 합니다. 위반 시 같은 법 제101조 제1항 제3호에 따라 <strong>1천만 원 이하의 과태료</strong> 대상입니다.</p>
+        <p class="ref">근거: 「식품위생법」 제88조·제101조 · <a href="https://www.law.go.kr/법령/식품위생법" target="_blank" rel="noopener">식품위생법 원문 ↗</a></p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary>
+        <span class="qno">식품 Q3</span><span class="qtext">황색포도상구균 식중독의 원인 독소와 열에 대한 특성은?</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>장독소(Enterotoxin) · 내열성(100℃ 가열로도 파괴되지 않음)</span></p>
+        <p class="exp">균 자체보다 식품에서 증식하며 만든 <strong>장독소(Enterotoxin)</strong>가 구토·복통을 유발하며, 독소는 열에 강해 <strong>100℃ 가열로도 파괴되지 않아</strong> 재가열해도 식중독을 막을 수 없습니다.</p>
+        <p class="ref">근거: 식품의약품안전처 식중독 예방 정보 · <a href="https://www.mfds.go.kr/" target="_blank" rel="noopener">식품의약품안전처 ↗</a></p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary>
+        <span class="qno">식품 Q4</span><span class="qtext">「농수산물 품질관리법 시행규칙」 제5조 표준규격 등급 기준에 포함되지 않는 것은?</span>
+        <span class="opts">① 신선도　② 꼭지길이　③ 숙도　④ 건조도</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>② 꼭지길이</span></p>
+        <p class="exp">등급규격의 일반 기준은 고르기·크기·형태·색깔·신선도·건조도·결점·숙도·선별 상태 등이며, <strong>꼭지길이</strong>는 일부 품목의 세부 항목입니다.</p>
+        <p class="ref">근거: 「농수산물 품질관리법 시행규칙」 제5조 · <a href="https://www.law.go.kr/법령/농수산물품질관리법시행규칙" target="_blank" rel="noopener">시행규칙 원문 ↗</a></p>
+      </div>
+    </details>
+
+    <!-- 안전 -->
+    <details class="q">
+      <summary>
+        <span class="qno safe">안전 Q1</span><span class="qtext">[위험물] 「위험물안전관리법 시행령」 제15조 제1항에 따른 예방규정 작성 대상이 아닌 것은?</span>
+        <span class="opts">① 제조소: 지정수량 10배 이상　② 옥외저장소: 100배 이상　③ 옥내탱크저장소: 200배 이상　④ 옥외탱크저장소: 200배 이상</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>③ 옥내탱크저장소: 200배 이상</span></p>
+        <p class="exp">예방규정 작성 대상은 제조소(10배)·옥외저장소(100배)·옥내저장소(150배)·옥외탱크저장소(200배)·암반탱크저장소·이송취급소·일반취급소(10배 이상, 일부 제외)이며, <strong>옥내탱크저장소</strong>는 대상에서 제외됩니다.</p>
+        <p class="ref">근거: 「위험물안전관리법 시행령」 제15조 제1항 · <a href="https://www.law.go.kr/법령/위험물안전관리법시행령" target="_blank" rel="noopener">시행령 원문 ↗</a></p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary>
+        <span class="qno safe">안전 Q2</span><span class="qtext">[가스] 「도시가스사업법 시행규칙」 제25조에 따른 특정가스사용시설의 정기검사 주기와 기한은?</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>최초 완성검사증명서를 받은 날 기준 매 1년이 되는 날의 전후 30일 이내</span></p>
+        <p class="exp">같은 조 제3항 제3호 기준입니다(경로당·가정어린이집은 10년 특례). 정기검사를 이행하지 않으면 1년 이하의 징역 또는 1,000만 원 이하의 벌금 대상입니다.</p>
+        <p class="ref">근거: 「도시가스사업법 시행규칙」 제25조 · <a href="https://www.law.go.kr/법령/도시가스사업법시행규칙" target="_blank" rel="noopener">시행규칙 원문 ↗</a></p>
+      </div>
+    </details>
+
+    <details class="q">
+      <summary>
+        <span class="qno safe">안전 Q3</span><span class="qtext">[유해화학물질] 「화학물질관리법」 제24조에 따른 정기검사 차등 주기(1군 가 / 1군 나·다 / 2군 / 면제)와 화학사고 발생 시 수시검사 기한은?</span>
+      </summary>
+      <div class="qbody">
+        <p class="ans"><b>정답</b><span>정기검사 1년 / 2년 / 3년 / 4년 · 수시검사 사고 발생 후 7일 이내</span></p>
+        <p class="exp">화학사고예방관리계획서 구분·위험도에 따라 정기검사 주기가 1~4년으로 차등 적용되며, 화학사고가 발생하면 <strong>7일 이내</strong>에 수시검사를 받아야 합니다.</p>
+        <p class="ref">근거: 「화학물질관리법」 제24조 · <a href="https://www.law.go.kr/법령/화학물질관리법" target="_blank" rel="noopener">화학물질관리법 원문 ↗</a> · <a href="https://www.keco.or.kr/web/lay1/S1T196C1126/contents.do" target="_blank" rel="noopener">한국환경공단 검사·진단 안내 ↗</a></p>
+      </div>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <p>2026-12-19 (토) 식품·안전 일일 브리핑 · 공개 자료를 요약한 참고용 페이지입니다.<br>출처: 식품의약품안전처 식중독 예측지도 · Apple Weather · AirKorea · 국가법령정보센터 · 한국소방안전원 · 한국가스안전공사 · 한국환경공단 및 각 언론 보도</p>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('toggleAll');
+  if(!btn){return;}
+  var items=Array.prototype.slice.call(document.querySelectorAll('details.q'));
+  btn.addEventListener('click',function(){
+    var anyClosed=items.some(function(d){return !d.open;});
+    items.forEach(function(d){d.open=anyClosed;});
+    btn.textContent=anyClosed?'정답 모두 접기':'정답 모두 펼치기';
+  });
+})();
+</script>
+</body>
+</html>
