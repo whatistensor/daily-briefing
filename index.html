@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#1e3a8a">
-<meta name="description" content="2026-12-19(토) 식중독 예측지수, 날씨·대기질, 식품·조달 동향, 안전·군 환경관리 동향, 자격시험 실전 문제를 담은 일일 브리핑.">
+<meta name="description" content="2026-12-19(토) 식중독 예측지수, 날씨·대기질·도로 CCTV, 식품·조달 동향, 안전·군 환경관리 동향, 자격시험 실전 문제를 담은 일일 브리핑.">
 <title>2026-12-19 (토) 식품·안전 일일 브리핑</title>
 <style>
   :root{
@@ -197,11 +197,27 @@
   .wx-tag.good{background:#e6f6f4;color:var(--green)}
   .wx-tag.mid{background:#fef6e7;color:var(--amber)}
   @media (min-width:600px){
-    .wx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .wx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .wx{grid-template-columns:1fr;justify-items:start}
     .wx-temp{justify-self:start}
     .wx-tags{grid-column:auto}
   }
+
+  /* road cctv */
+  .road-sub{margin:18px 0 6px;font-size:15px;font-weight:800;letter-spacing:-.01em}
+  .road-grid{display:grid;gap:10px;grid-template-columns:1fr}
+  @media (min-width:600px){
+    .road-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  .road{border:1px solid var(--line);border-radius:13px;background:#fbfcfe;overflow:hidden}
+  .road-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px 8px}
+  .road-head h3{margin:0;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-.01em}
+  .road-shot{margin:0;background:#0b1220;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .road-shot img{display:block;width:100%;height:auto}
+  .road-body{padding:9px 12px 10px}
+  .road-body p{margin:2px 0 0;font-size:12.5px;line-height:1.55;color:#374151}
+  .road-body p b{color:var(--ink)}
+  .road-body .road-time{margin-top:6px;font-size:11px;font-weight:700;color:var(--muted)}
 
   /* trends & safety items */
   .item{padding:13px 0 12px;border-top:1px solid var(--line)}
@@ -357,10 +373,10 @@
   <div class="hero-inner">
     <p class="hero-date">2026. 12. 19. 토요일</p>
     <h1>식품·안전 일일 브리핑</h1>
-    <p class="hero-sub">식중독 예측지수 · 날씨·대기질 · 식품·조달 · 안전·군 환경관리 · 자격시험</p>
+    <p class="hero-sub">식중독 예측지수 · 날씨·도로(CCTV) · 식품·조달 · 안전·군 환경관리 · 자격시험</p>
     <nav class="toc" aria-label="목차">
       <a href="#poison">🦠 식중독</a>
-      <a href="#weather">🌤 날씨·대기질</a>
+      <a href="#weather">🌤 날씨·도로</a>
       <a href="#food">📦 식품·조달</a>
       <a href="#safety">🦺 안전·환경</a>
       <a href="#quiz">📝 자격시험 7문항</a>
@@ -422,50 +438,121 @@
     <p class="note">출처: 식품의약품안전처 식중독 예측지도 (poisonmap.mfds.go.kr) · <a href="https://poisonmap.mfds.go.kr/" target="_blank" rel="noopener">식중독 예측지도 바로가기 ↗</a></p>
   </section>
 
-  <!-- ② 날씨·대기질 -->
+  <!-- ② 날씨·대기질·도로 -->
   <section class="card" id="weather">
     <div class="card-head">
       <div class="ico" aria-hidden="true">🌤</div>
-      <h2>날씨·대기질</h2>
+      <h2>날씨·대기질·도로</h2>
     </div>
-    <p class="card-meta">포천 · 철원 · 연천 · 2026-12-19 (토) 오전 6시대 확인</p>
+    <p class="card-meta">포천 · 철원 · 연천 · 양주 / 2026-12-19 (토) 11:42~12:01 확인</p>
 
     <div class="wx-summary">
-      <span class="chip">🌡 -7 ~ 0℃</span>
+      <span class="chip">🌡 현재 -3 ~ -2℃ (체감 -5 ~ -6℃)</span>
       <span class="chip">☂ 강수확률 0%</span>
       <span class="chip">🌫 대기질 좋음~보통</span>
+      <span class="chip">🛣 CCTV 4개 구간 확인</span>
     </div>
 
     <div class="wx-grid">
       <div class="wx">
-        <div class="wx-name">포천시</div>
-        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>-1℃</div>
+        <div class="wx-name">포천시 이동면</div>
+        <div class="wx-temp"><small>현재</small>-3℃ <small>체감</small>-5℃</div>
         <div class="wx-tags">
+          <span class="wx-tag">흐림</span>
+          <span class="wx-tag">최저 -7 / 최고 -2℃</span>
           <span class="wx-tag">강수 0%</span>
-          <span class="wx-tag good">PM10 좋음</span>
-          <span class="wx-tag mid">PM2.5 보통</span>
+          <span class="wx-tag good">PM10 23 좋음</span>
+          <span class="wx-tag mid">PM2.5 21 보통</span>
         </div>
       </div>
       <div class="wx">
-        <div class="wx-name">철원군</div>
-        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>-1℃</div>
+        <div class="wx-name">철원군 갈말읍</div>
+        <div class="wx-temp"><small>현재</small>-3℃ <small>체감</small>-5℃</div>
         <div class="wx-tags">
+          <span class="wx-tag">대체로 흐림</span>
+          <span class="wx-tag">최저 -7 / 최고 -1℃</span>
           <span class="wx-tag">강수 0%</span>
-          <span class="wx-tag good">PM10 좋음</span>
-          <span class="wx-tag mid">PM2.5 보통</span>
+          <span class="wx-tag good">PM10 16 좋음</span>
+          <span class="wx-tag good">PM2.5 15 좋음</span>
         </div>
       </div>
       <div class="wx">
-        <div class="wx-name">연천군</div>
-        <div class="wx-temp"><small>최저</small>-7℃ <small>최고</small>0℃</div>
+        <div class="wx-name">연천군 전곡읍</div>
+        <div class="wx-temp"><small>현재</small>-2℃ <small>체감</small>-5℃</div>
         <div class="wx-tags">
+          <span class="wx-tag">흐림</span>
+          <span class="wx-tag">최저 -7 / 최고 0℃</span>
           <span class="wx-tag">강수 0%</span>
-          <span class="wx-tag good">PM10 좋음</span>
-          <span class="wx-tag good">PM2.5 좋음</span>
+          <span class="wx-tag good">PM10 12 좋음</span>
+          <span class="wx-tag good">PM2.5 14 좋음</span>
+        </div>
+      </div>
+      <div class="wx">
+        <div class="wx-name">양주시</div>
+        <div class="wx-temp"><small>현재</small>-2℃ <small>체감</small>-6℃</div>
+        <div class="wx-tags">
+          <span class="wx-tag">흐림</span>
+          <span class="wx-tag">최저 -7 / 최고 0℃</span>
+          <span class="wx-tag">강수 0%</span>
+          <span class="wx-tag good">PM10 15 좋음</span>
+          <span class="wx-tag good">PM2.5 5 좋음</span>
         </div>
       </div>
     </div>
-    <p class="note">출처: Apple Weather (WeatherKit) · AirKorea(한국환경공단) 06:00~06:18 기준 · 대기질은 PM10·PM2.5 1시간 등급</p>
+    <p class="note">출처: <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener"> Weather</a> (11:52) · <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea · 한국환경공단</a> (11:00 1시간 등급 · 포천 일동면 / 철원 갈말읍 / 연천 전곡 / 양주 고읍 관측소)</p>
+
+    <div class="callout">
+      <h3>🛣 시간대별 주행 위험</h3>
+      <ul>
+        <li><strong>지금~16시 (영하권 지속, -3~0℃):</strong> 낮에도 영하권(-3~-1℃)이 이어집니다. 교량·터널 입출구·산간 그늘(국도 47·43·37호선, 축석령 등)의 잔존 습기·살얼음 주의.</li>
+        <li><strong>17시 이후 (재결빙):</strong> 기온이 다시 -2~-4℃로 내려가 녹았던 물기·눈이 얼어붙을 수 있습니다.</li>
+      </ul>
+    </div>
+
+    <h3 class="road-sub">🚧 도로 CCTV 확인 (4개 구간, 11:48~12:01)</h3>
+    <div class="road-grid">
+      <div class="road">
+        <div class="road-head"><span class="tag amber">국도 47호선</span><h3>포천 이동면 · 산마루캠핑장</h3></div>
+        <figure class="road-shot"><img src="cctv-2026-12-19-47-pocheon-sanmaru.png" alt="네이버 지도 CCTV LIVE — 국도47호선 포천 산마루캠핑장. 갓길과 산자락·수목에 적설이 남은 가운데 노면이 드러나 있음" width="374" height="404" loading="lazy"></figure>
+        <div class="road-body">
+          <p><b>노면</b> 아스팔트는 드러나 있으나 젖은 듯 어둡게 보임</p>
+          <p><b>적설</b> 갓길·사면·수목에 적설 잔존</p>
+          <p><b>소통</b> 화면 내 차량 통행 없음 (한적)</p>
+          <p class="road-time">확인 11:48 · 네이버 지도 CCTV 레이어 LIVE · 국토교통부 제공</p>
+        </div>
+      </div>
+      <div class="road">
+        <div class="road-head"><span class="tag amber">국도 43호선</span><h3>철원 갈말읍 · 군탄사거리</h3></div>
+        <figure class="road-shot"><img src="cctv-2026-12-19-43-cheorwon-guntan.png" alt="네이버 지도 CCTV LIVE — 국도43호선 철원 군탄사거리. 마른 노면과 적설 없는 주변" width="374" height="404" loading="lazy"></figure>
+        <div class="road-body">
+          <p><b>노면</b> 마른 상태</p>
+          <p><b>적설</b> 도로·주변 밭에 없음</p>
+          <p><b>소통</b> 차량 드물게 통행, 원활</p>
+          <p class="road-time">확인 11:59 · 네이버 지도 CCTV 레이어 LIVE · 국토교통부 제공</p>
+        </div>
+      </div>
+      <div class="road">
+        <div class="road-head"><span class="tag amber">국도 37호선</span><h3>연천 은대교차로</h3></div>
+        <figure class="road-shot"><img src="cctv-2026-12-19-37-yeoncheon-eundae.png" alt="네이버 지도 CCTV LIVE — 국도37호선 연천 은대교차로. 마른 노면, 좌측 논·하천 주변에 옅은 흰빛" width="374" height="404" loading="lazy"></figure>
+        <div class="road-body">
+          <p><b>노면</b> 마른 상태 (교차로 확장 구간 포함)</p>
+          <p><b>적설</b> 도로에는 없음 · 좌측 논·하천 주변 옅은 흰빛(잔설·결빙으로 보임)</p>
+          <p><b>소통</b> 차량 몇 대 확인, 원활</p>
+          <p class="road-time">확인 12:00 · 네이버 지도 CCTV 레이어 LIVE · 국토교통부 제공</p>
+        </div>
+      </div>
+      <div class="road">
+        <div class="road-head"><span class="tag amber">국도 3호선</span><h3>양주 고암IC</h3></div>
+        <figure class="road-shot"><img src="cctv-2026-12-19-3-yangju-goam.png" alt="네이버 지도 CCTV LIVE — 국도3호선 양주 고암IC. 마른 노면으로 차량이 원활히 통행" width="374" height="404" loading="lazy"></figure>
+        <div class="road-body">
+          <p><b>노면</b> 마른 상태</p>
+          <p><b>적설</b> 없음 (주변 맨땅·겨울 나무)</p>
+          <p><b>소통</b> 차량 여러 대 통행, 원활</p>
+          <p class="road-time">확인 12:01 · 네이버 지도 CCTV 레이어 LIVE · 국토교통부 제공</p>
+        </div>
+      </div>
+    </div>
+    <p class="note">CCTV 출처: <a href="https://www.its.go.kr/" target="_blank" rel="noopener">국토교통부 국가교통정보센터(ITS)</a> 실시간 CCTV · <a href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도</a> 테마 → CCTV 레이어에서 2026-12-19 11:48~12:01 화면 캡처. 네이버 지도 안내대로 실제 상황과 30초~1분 정도 차이가 날 수 있습니다.</p>
   </section>
 
   <!-- ③ 식품·조달 주요 동향 -->
@@ -659,7 +746,7 @@
 </main>
 
 <footer>
-  <p>2026-12-19 (토) 식품·안전 일일 브리핑 · 공개 자료를 요약한 참고용 페이지입니다.<br>출처: 식품의약품안전처 식중독 예측지도 · Apple Weather · AirKorea · 국가법령정보센터 · 한국소방안전원 · 한국가스안전공사 · 한국환경공단 및 각 언론 보도</p>
+  <p>2026-12-19 (토) 식품·안전 일일 브리핑 · 공개 자료를 요약한 참고용 페이지입니다.<br>출처: 식품의약품안전처 식중독 예측지도 · Apple Weather · AirKorea · 국토교통부 국가교통정보센터(ITS) CCTV · 국가법령정보센터 · 한국소방안전원 · 한국가스안전공사 · 한국환경공단 및 각 언론 보도</p>
 </footer>
 
 <script>
